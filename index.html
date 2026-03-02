@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Trading & Finance | Millennium Quantitative Systems</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root { --brand-gold: #d4af37; --brand-navy: #0a192f; }
+        body { font-family: 'Inter', sans-serif; background-color: #050b14; color: #e2e8f0; }
+        h1, h2, h3, .serif { font-family: 'Cormorant Garamond', serif; }
+        .gold-gradient { background: linear-gradient(135deg, #d4af37 0%, #f1d592 50%, #d4af37 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .glass { background: rgba(10, 25, 47, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(212, 175, 55, 0.2); }
+        .on-live-badge { color: #ff0000; font-weight: 900; letter-spacing: -0.05em; text-transform: uppercase; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .5; transform: scale(1.05); } }
+        .profit-green { color: #4ade80; text-shadow: 0 0 10px rgba(74, 222, 128, 0.3); }
+        .trading-row:hover { background: rgba(212, 175, 55, 0.05); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed w-full z-50 glass top-0 left-0 px-8 py-4 flex justify-between items-center border-b border-white/5">
+        <div class="flex flex-col">
+            <span class="text-2xl font-bold tracking-widest gold-gradient uppercase">Apex Trading & Finance</span>
+            <span class="text-[10px] uppercase tracking-[0.4em] text-slate-400">Institutional Mirror Trading | Est. 1024 AD</span>
+        </div>
+        <div class="hidden lg:flex space-x-8 text-xs font-semibold uppercase tracking-widest text-slate-300">
+            <a href="#strategies" class="hover:text-[#d4af37] transition-colors">Alpha Strategies</a>
+            <a href="#leaderboard" class="hover:text-[#d4af37] transition-colors">Leaderboard</a>
+            <a href="#terminal" class="hover:text-[#d4af37] transition-colors">Live Terminal</a>
+            <a href="#join" class="bg-[#d4af37] text-black px-6 py-2 font-bold hover:bg-white transition-all">Connect Wallet</a>
+        </div>
+    </nav>
+
+    <section class="pt-40 pb-12 px-8 max-w-7xl mx-auto text-center">
+        <h2 class="text-[#d4af37] uppercase tracking-[0.8em] text-xs mb-4">Millennium Wealth Compounding</h2>
+        <h1 class="text-6xl lg:text-8xl font-bold mb-6">Mirror the <span class="italic font-light text-slate-500">Master</span>.</h1>
+        <p class="text-slate-400 max-w-2xl mx-auto text-lg mb-10">
+            Stop guessing. Apex Trading & Finance allows you to mirror the exact trades of our top-tier institutional algorithms with 0ms latency.
+        </p>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+            <div class="p-6 border border-slate-800 bg-slate-900/40 rounded-xl">
+                <p class="text-[10px] text-slate-500 uppercase font-bold mb-1">Total Assets Mirrored</p>
+                <p class="text-3xl font-bold">$1.84B</p>
+            </div>
+            <div class="p-6 border border-slate-800 bg-slate-900/40 rounded-xl">
+                <p class="text-[10px] text-slate-500 uppercase font-bold mb-1">Avg Monthly ROI</p>
+                <p class="text-3xl font-bold profit-green">+14.2%</p>
+            </div>
+            <div class="p-6 border border-slate-800 bg-slate-900/40 rounded-xl">
+                <p class="text-[10px] text-slate-500 uppercase font-bold mb-1">Active Mirror Nodes</p>
+                <p class="text-3xl font-bold">14,209</p>
+            </div>
+            <div class="p-6 border border-slate-800 bg-slate-900/40 rounded-xl">
+                <p class="text-[10px] text-slate-500 uppercase font-bold mb-1">Success Rate</p>
+                <p class="text-3xl font-bold">98.4%</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="terminal" class="py-20 px-8 max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-5 gap-0 rounded-3xl overflow-hidden border border-[#d4af37]/30 shadow-[0_0_50px_rgba(212,175,55,0.1)] bg-slate-950">
+            
+            <div class="lg:col-span-3 relative h-[600px] bg-black">
+                <div class="absolute inset-0 opacity-40">
+                    
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                
+                <div class="absolute top-10 left-10 z-10">
+                    <h2 class="text-7xl on-live-badge italic">ON LIVE TRADE</h2>
+                    <p class="text-white text-sm tracking-[0.4em] font-bold mt-2 bg-black/80 px-4 py-2 border border-red-600/50 inline-block">STRATEGY: GOLDEN PHOENIX HFT</p>
+                </div>
+
+                <div class="absolute bottom-10 right-10 text-right space-y-2 font-mono">
+                    <p class="text-xs text-[#4ade80]">ENTRY: $64,210.45</p>
+                    <p class="text-xs text-white/50">STOP LOSS: $63,100.00</p>
+                    <p class="text-xs text-blue-400 underline cursor-pointer uppercase">View Blockchain Verification</p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-2 p-10 flex flex-col justify-between border-l border-white/5">
+                <div>
+                    <h3 class="text-3xl mb-6">Strategy Analytics</h3>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-end border-b border-white/5 pb-4">
+                            <span class="text-slate-400 text-xs uppercase font-bold tracking-widest">Master Trader</span>
+                            <span class="text-lg font-bold">Apex AI-Bot v9.4</span>
+                        </div>
+                        <div class="flex justify-between items-end border-b border-white/5 pb-4">
+                            <span class="text-slate-400 text-xs uppercase font-bold tracking-widest">Historical Alpha</span>
+                            <span class="text-lg font-bold profit-green">+412% (3Yr)</span>
+                        </div>
+                        <div class="flex justify-between items-end border-b border-white/5 pb-4">
+                            <span class="text-slate-400 text-xs uppercase font-bold tracking-widest">Volatility Index</span>
+                            <span class="text-lg font-bold text-yellow-500">Low-Moderate</span>
+                        </div>
+                        <div class="flex justify-between items-end border-b border-white/5 pb-4">
+                            <span class="text-slate-400 text-xs uppercase font-bold tracking-widest">Base Currency</span>
+                            <span class="text-lg font-bold">USDT / BTC / XAU</span>
+                        </div>
+                    </div>
+
+                    <p class="mt-8 text-sm text-slate-400 leading-relaxed italic">
+                        "The Golden Phoenix strategy mirrors high-frequency arbitrage opportunities across 14 global exchanges. Since its 2024 upgrade, it has maintained a 0.00% drawdown during weekend trading sessions."
+                    </p>
+                </div>
+
+                <button class="mt-8 w-full py-5 bg-[#d4af37] text-black font-black text-sm uppercase tracking-[0.3em] hover:bg-white transition-all transform hover:-translate-y-1">
+                    Start Mirroring This Strategy
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="leaderboard" class="py-24 px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h3 class="text-4xl font-bold mb-4">Elite Mirror Portfolios</h3>
+            <p class="text-slate-500 uppercase tracking-widest text-xs">Live Institutional Performance Ranking</p>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-white/5 glass">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-white/5 text-[10px] uppercase tracking-[0.2em] text-slate-400">
+                        <th class="p-6">Investor Node</th>
+                        <th class="p-6">Strategy Type</th>
+                        <th class="p-6 text-right">Balance Mirrored</th>
+                        <th class="p-6 text-right">Daily Profit</th>
+                        <th class="p-6 text-right">Total PNL</th>
+                        <th class="p-6 text-center">Status</th>
+                    </tr>
+                </thead>
+                <tbody class="text-sm font-medium">
+                    <tr class="trading-row border-b border-white/5 transition-all">
+                        <td class="p-6 flex items-center">
+                            <div class="w-8 h-8 rounded-full bg-gradient-to-br from-[#d4af37] to-yellow-600 mr-3"></div>
+                            Axion_Capital
+                        </td>
+                        <td class="p-6 font-mono text-xs">Aggressive HFT</td>
+                        <td class="p-6 text-right font-bold">$12,450,200</td>
+                        <td class="p-6 text-right profit-green">+$142,400 (1.14%)</td>
+                        <td class="p-6 text-right profit-green">+$4.2M</td>
+                        <td class="p-6 text-center"><span class="px-3 py-1 bg-green-500/10 text-green-400 text-[10px] rounded-full border border-green-500/20">SYNCED</span></td>
+                    </tr>
+                    <tr class="trading-row border-b border-white/5 transition-all">
+                        <td class="p-6 flex items-center">
+                            <div class="w-8 h-8 rounded-full bg-slate-700 mr-3"></div>
+                            Vanguard_Mirror
+                        </td>
+                        <td class="p-6 font-mono text-xs">Conservative Alpha</td>
+                        <td class="p-6 text-right font-bold">$85,100,000</td>
+                        <td class="p-6 text-right profit-green">+$245,000 (0.28%)</td>
+                        <td class="p-6 text-right profit-green">+$12.8M</td>
+                        <td class="p-6 text-center"><span class="px-3 py-1 bg-green-500/10 text-green-400 text-[10px] rounded-full border border-green-500/20">SYNCED</span></td>
+                    </tr>
+                    <tr class="trading-row border-b border-white/5 transition-all">
+                        <td class="p-6 flex items-center">
+                            <div class="w-8 h-8 rounded-full bg-slate-700 mr-3"></div>
+                            Quantum_Leap_01
+                        </td>
+                        <td class="p-6 font-mono text-xs">Mirror Strategy B</td>
+                        <td class="p-6 text-right font-bold">$1,200,450</td>
+                        <td class="p-6 text-right profit-green">+$22,100 (1.84%)</td>
+                        <td class="p-6 text-right profit-green">+$140K</td>
+                        <td class="p-6 text-center"><span class="px-3 py-1 bg-green-500/10 text-green-400 text-[10px] rounded-full border border-green-500/20">SYNCED</span></td>
+                    </tr>
+                    <tr class="trading-row transition-all">
+                        <td class="p-6 flex items-center">
+                            <div class="w-8 h-8 rounded-full bg-slate-700 mr-3"></div>
+                            Heritage_Trust_AR
+                        </td>
+                        <td class="p-6 font-mono text-xs">Institutional Yield</td>
+                        <td class="p-6 text-right font-bold">$5,000,000</td>
+                        <td class="p-6 text-right profit-green">+$18,200 (0.36%)</td>
+                        <td class="p-6 text-right profit-green">+$940K</td>
+                        <td class="p-6 text-center"><span class="px-3 py-1 bg-green-500/10 text-green-400 text-[10px] rounded-full border border-green-500/20">SYNCED</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="py-20 px-8 max-w-7xl mx-auto border-t border-white/5">
+        <div class="grid md:grid-cols-3 gap-12">
+            <div>
+                <div class="text-yellow-500 mb-4 flex">
+                    <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-slate-400 text-sm italic mb-6">"Mirroring Apex has been the most professional financial move I've made. The daily profit payouts are consistent and the transparency is unmatched."</p>
+                <p class="text-xs font-bold uppercase tracking-widest text-white">— Michael S., Lead Equity Partner</p>
+            </div>
+            <div>
+                <div class="text-yellow-500 mb-4 flex">
+                    <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-slate-400 text-sm italic mb-6">"I appreciate that they display live trades. Most firms hide their data, but Apex lets you see exactly how the alpha is being generated in real-time."</p>
+                <p class="text-xs font-bold uppercase tracking-widest text-white">— Sarah K., Wealth Advisor</p>
+            </div>
+            <div>
+                <div class="text-yellow-500 mb-4 flex">
+                    <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-slate-400 text-sm italic mb-6">"Juicy profits, low latency, and millenium-old heritage. What else could an investor ask for? The Mirror Terminal is flawless."</p>
+                <p class="text-xs font-bold uppercase tracking-widest text-white">— Chen W., Quant Specialist</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-20 px-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start">
+            <div class="mb-12 md:mb-0">
+                <h4 class="text-xl font-bold gold-gradient mb-4 uppercase tracking-widest">Apex Trading & Finance</h4>
+                <p class="text-slate-600 text-xs uppercase tracking-widest leading-loose">
+                    Headquarters: 1 Finance Square, London <br>
+                    Est. 1024 AD | Global Regulatory ID: ATF-88-999
+                </p>
+            </div>
+            <div class="text-right">
+                <p class="text-slate-500 text-[10px] uppercase font-bold mb-4">Institutional Partners</p>
+                <div class="flex space-x-6 grayscale opacity-50">
+                    <span class="text-xs font-bold">BLOOMBERG</span>
+                    <span class="text-xs font-bold">REUTERS</span>
+                    <span class="text-xs font-bold">CME GROUP</span>
+                </div>
+                <p class="mt-12 text-[9px] text-slate-700">© 2026 Apex Trading Group. Trading involves significant risk of loss.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
